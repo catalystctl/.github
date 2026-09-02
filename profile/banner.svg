@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="460" viewBox="0 0 1500 460" role="img" aria-label="Catalyst — the modern open-source game server panel">
+  <defs>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd9a0"/>
+      <stop offset="1" stop-color="#f99c00"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f99c00" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#f99c00" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="1.1" fill="#f99c00" opacity="0.08"/>
+    </pattern>
+    <filter id="blur18" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1500" height="460" rx="28" fill="#0b0a08"/>
+  <rect width="1500" height="460" rx="28" fill="url(#dots)"/>
+  <ellipse cx="200" cy="60" rx="320" ry="220" fill="url(#glow)"/>
+  <ellipse cx="1320" cy="420" rx="340" ry="230" fill="url(#glow)" opacity="0.85"/>
+  <rect x="1" y="1" width="1498" height="458" rx="27" fill="none" stroke="#2a2117" stroke-width="2"/>
+
+  <text x="750" y="152" text-anchor="middle" font-family="'Outfit','Segoe UI',system-ui,-apple-system,sans-serif" font-size="96" font-weight="700" letter-spacing="10" fill="#f99c00" opacity="0.45" filter="url(#blur18)">CATALYST</text>
+  <text x="750" y="152" text-anchor="middle" font-family="'Outfit','Segoe UI',system-ui,-apple-system,sans-serif" font-size="96" font-weight="700" letter-spacing="10" fill="url(#amber)">CATALYST</text>
+  <text x="750" y="210" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="29" fill="#b9b1a4">The modern open-source alternative to Pterodactyl</text>
+
+  <rect x="190" y="252" width="1120" height="148" rx="16" fill="#14100c" stroke="#2c241a" stroke-width="1.5"/>
+  <circle cx="232" cy="290" r="7" fill="#ff5f56"/>
+  <circle cx="256" cy="290" r="7" fill="#ffbd2e"/>
+  <circle cx="280" cy="290" r="7" fill="#27c93f"/>
+  <text x="750" y="296" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#6f675c">catalyst — install</text>
+
+  <text x="232" y="348" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="18" fill="#f99c00">$</text>
+  <text x="254" y="348" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="18" fill="#e8e2d8">curl -fsSL https://raw.githubusercontent.com/catalystctl/catalyst/main/install.sh | bash</text>
+  <text x="232" y="380" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="16" fill="#61c253">✓ Catalyst is running → https://panel.example.com</text>
+
+  <text x="750" y="436" text-anchor="middle" font-family="'Segoe UI',system-ui,sans-serif" font-size="16" fill="#857c6e">GPLv3 · self-hosted · containerd native · one-line install</text>
+</svg>
